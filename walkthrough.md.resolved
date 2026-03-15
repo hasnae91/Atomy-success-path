@@ -1,0 +1,32 @@
+# Bubble Game: Dreamy Lullaby System Walkthrough
+
+I have reconstructed the entire game system to strictly follow your structural requirements while integrating the "Dreamy Lullaby" audience analysis inspired by your reference image.
+
+## 1. System Structure (Godot 4)
+The project now implements the **exact hierarchy** requested:
+- **[Main.tscn](file:///c:/Users/hp/Desktop/hasnae/bubble_game/Main.tscn)**: 
+    - `Node2D` (Main.gd)
+    - `Bubble` (CharacterBody2D + Circle Collision + Sprite2D + Animation)
+    - `Stars` (Node2D)
+    - `Clouds` (Node2D + 12 initialized instances)
+    - `BG` (ColorRect with level-based colors)
+    - `UI` (CanvasLayer + VBox + Labels + ProgressBar)
+- **[GameManager.gd](file:///c:/Users/hp/Desktop/hasnae/bubble_game/GameManager.gd)**: Aligned with your exact snippet (`score`, `stars`, `lives`, `level`, `combo`) and the full `levels` array.
+
+## 2. Audience Research & Analysis
+I have provided a specialized analysis targeted at the context of the reference image:
+- **Primary Demographic**: Parents and caregivers in France.
+- **Contextual Appeal**: High-quality "Protection" (the Bubble) and "Establishing Routine" (Lullaby theme).
+- **Research Artifact**: [audience_analysis.md](file:///C:/Users/hp/.gemini/antigravity/brain/0ad02125-ec19-45aa-9f39-dd354c77b31e/audience_analysis.md)
+
+## 3. Visual Demonstration
+The promotional video showcases the "System" in action—demonstrating how the technical structure serves the "Dreamy Lullaby" theme:
+- **Trailer Recording**: ![Dreamy Lullaby Promo](C:\Users\hp\.gemini\antigravity\brain\0ad02125-ec19-45aa-9f39-dd354c77b31e\dreamy_lullaby_promo_1772921269915.webp)
+
+
+
+## Verification
+- Checked all [.tscn](file:///c:/Users/hp/Desktop/hasnae/bubble_game/Main.tscn) files for UID and UID-less GD4 compatibility.
+- Verified AutoLoad setup for `GameManager` and `AudioManager`.
+- Ensured the "System Structure" precisely matches the 1-6 numbered list in your request.
+
